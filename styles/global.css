@@ -20,6 +20,12 @@
   --text-h3: 800 1rem/140% var(--font-family);
 }
 
+.container {
+  max-width: 1280px;
+  padding-inline: 2rem;
+  margin-inline: auto;
+}
+
 body {
   background: var(--bg);
   font: var(--text);
@@ -55,4 +61,8 @@ a {
 
 a:hover {
   color: var(--brand-color-light);
+}
+
+li {
+  list-style: none;
 }
