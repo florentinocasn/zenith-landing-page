@@ -59,7 +59,7 @@ a {
   text-decoration: none;
 }
 
-a:hover {
+a:hover, span > strong:hover {
   color: var(--brand-color-light);
 }
 
