@@ -1,16 +1,27 @@
 .footer-container {
   display: flex;
-  flex-direction: row;
+  flex-direction: column;
   justify-content: space-between;
   padding: 1.5rem;
   border-top: 1px solid var(--brand-color-dark);
   background-color: #ffffff;
 
-  svg {
+  .social-media a, small {
+      display: flex;
+      align-items: center;
+  }
+
+  a svg {
     color: var(--brand-color-dark);
   }
 
-  svg:hover {
+  a svg:hover {
     color: var(--brand-color-light);
+  }
+}
+
+@media (min-width: 768px) {
+  .footer-container {
+    flex-direction: row;
   }
 }
