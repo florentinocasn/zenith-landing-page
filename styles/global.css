@@ -9,12 +9,13 @@ html {
 }
 
 :root {
-  --brand-color-light: #D52941;
-  --brand-color-dark: #990D35;
-  --bg: linear-gradient(to right, #FFFFFF, #FFF8E8);
-  --stroke-color: #FCD581;
-  --text-color-primary: #000000;
-  --text-color-secondary: #300007;
+  --brand-color-light: #4B88A2;
+  --brand-color-dark: #BB0A21;
+  --bg: #252627;
+  --bg-secondary: #FFF9FB;
+  --stroke-color: #4B88A2;
+  --text-color-primary: #D3D4D9;
+  --text-color-secondary: #252627;
 
   --font-family: "Poppins", sans-serif;
   --text: 400 1rem/160% var(--font-family);

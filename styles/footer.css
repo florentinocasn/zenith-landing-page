@@ -4,7 +4,8 @@
   justify-content: space-between;
   padding: 1.5rem;
   border-top: 1px solid var(--brand-color-dark);
-  background-color: #ffffff;
+  background-color: var(--bg-secondary);
+  color: var(--text-color-secondary);
 
   .social-media a, small {
       display: flex;
