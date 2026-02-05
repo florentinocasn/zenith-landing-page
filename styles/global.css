@@ -72,3 +72,11 @@ a {
 li {
   list-style: none;
 }
+
+a, ul {
+  transition: transform 0.2s ease;
+}
+
+a:hover, ul a:hover {
+  transform: scale(1.05);
+}

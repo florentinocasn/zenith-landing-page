@@ -31,13 +31,15 @@ main strong {
   border-radius: 50px;
   background-color: var(--brand-color-dark);
   color: var(--text-color-primary);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
 
 .btn-cta:hover {
   color: var(--text-color-primary);
   background-color: var(--brand-color-light);
   border: 1px solid var(--brand-color-light);
-  box-shadow: 0px 0px 15px var(--brand-color-light);
+  transform: scale(1.05);
+  box-shadow: 0 0 5px var(--brand-color-light);
 }
 
 .hero-image img {
@@ -133,6 +135,14 @@ h3 {
 
   .gallery-item {
     margin: 0.5rem;
+    cursor: pointer;
+
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+
+  .gallery-item:hover {
+    transform: scale(1.1);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
   }
 }
 
