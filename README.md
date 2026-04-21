@@ -1,6 +1,6 @@
 ![Preview do projeto](assets/preview.png)
 
-# Zenith – Landing Page
+# Zenith: Landing Page
 
 Página desenvolvida para a marca fictícia **Zenith**, focada na apresentação de headphones modernos, com design limpo e experiência visual atrativa.
 
@@ -19,17 +19,12 @@ Este projeto tem como objetivo praticar conceitos de desenvolvimento front-end, 
 ## ▶️ Como visualizar o projeto
 1. Clone o repositório:
    ```bash
-   git clone https://github.com/seu-usuario/zenith-landing-page.git
+   git clone https://github.com/florentinocasn/zenith-landing-page.git
 
 2. Abra o arquivo index.html no navegador.
 
 ## 🔗 Acesse o projeto
 https://florentinocasn.github.io/zenith-landing-page
 
-## 📝 Status do projeto
-
-Concluído.
-
-## Obs.:
-- Projeto feito para fins educativos apenas.
-- Imagens e ícones obtidos gratuitamente em [Unsplash](https://unsplash.com/pt-br) e [Phosphor Icons](https://phosphoricons.com/), respectivamente.
+## 📚 Sobre o projeto
+Desenvolvido para fins educativos. Imagens e ícones obtidos gratuitamente em [Unsplash](https://unsplash.com/pt-br) e [Phosphor Icons](https://phosphoricons.com/).
