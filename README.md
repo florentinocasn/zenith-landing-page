@@ -24,7 +24,7 @@ Este projeto tem como objetivo praticar conceitos de desenvolvimento front-end, 
 2. Abra o arquivo index.html no navegador.
 
 ## 🔗 Acesse o projeto
-https://florentinocasn.github.io/zenith-landing-page
+https://florentinocaze.github.io/zenith-landing-page
 
 ## 📚 Sobre o projeto
 Desenvolvido para fins educativos. Imagens e ícones obtidos gratuitamente em [Unsplash](https://unsplash.com/pt-br) e [Phosphor Icons](https://phosphoricons.com/).
